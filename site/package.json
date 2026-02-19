@@ -13,6 +13,6 @@
   "license": "MIT",
   "private": true,
   "dependencies": {
-    "harp": "~0.10.1"
+    "harp": "~0.47.2"
   }
 }

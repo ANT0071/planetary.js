@@ -19,13 +19,13 @@
   },
   "homepage": "http://planetaryjs.com",
   "devDependencies": {
-    "gulp": "~3.6.2",
+    "gulp": "~3.9.1",
     "gulp-concat": "BinaryMuse/gulp-concat",
     "gulp-header": "~1.0.2",
     "gulp-uglify": "~0.3.0",
     "gulp-rename": "~1.2.0",
-    "bower": "~1.2.8",
-    "gulp-jshint": "~1.6.1",
+    "bower": "~1.8.9",
+    "gulp-jshint": "~2.1.0",
     "gulp-replace": "~0.3.0"
   },
   "dependencies": {
